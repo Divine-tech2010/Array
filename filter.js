@@ -8,9 +8,15 @@ const firstLast6 = (arr) => {
     return arr.filter((value, index) => {
         return index === 0 && value === 6 || index === arr.length -1 && value === 6;
     });
-}
+};
+
+const samefirstLast = (arr) => {
+    return arr.filter((value, index) => {
+        return arr.length > 1 && (index === 0 || index === arr.length -1) && arr[0] === arr[arr.length -1];
+    });
+};
 
 
 
-console.log(firstLast6([6,15,30,45,2,1]));
+console.log(samefirstLast([3,15,30,45,2,3]));
 
