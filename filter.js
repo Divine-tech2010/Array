@@ -16,7 +16,13 @@ const samefirstLast = (arr) => {
     });
 };
 
+// Given an array of numbers, return only the even numbers. 
+const evenNumbers = (arr) => {
+    return arr.filter((value) => {
+        return value%2 === 0;
+    });
+};
 
 
-console.log(samefirstLast([3,15,30,45,2,3]));
+console.log(evenNumbers([3,15,30,45,2,3]));
 
