@@ -69,5 +69,10 @@ const numrange = (numbers, start, end) => {
     });
 }
 
+const multipleconditions = (users, age) =>{
+    return users.filter((user)=>{
+        return user.age >= age && user.active === true;
+    });
+}
 console.log();
 
