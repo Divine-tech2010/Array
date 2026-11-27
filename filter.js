@@ -51,5 +51,12 @@ const removeDuplicate = (numbers) => {
     });
 }
 
-console.log(removeDuplicate([4,4,4,2,3,5,6,8,5]));
+const fivelongCharacters = (words) => {
+    return words.filter((word)=> {
+        return word.length > 5;
+    });
+}
+
+
+console.log(fivelongCharacters(["Apple", "banana", "orange", "cat", "elephant", "grape"]));
 
