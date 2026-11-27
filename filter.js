@@ -57,6 +57,11 @@ const fivelongCharacters = (words) => {
     });
 }
 
+const productPrice = (products, target) => {
+    return products.filter((product)=> {
+        return product.price < target;
+    });
+}
 
 console.log(fivelongCharacters(["Apple", "banana", "orange", "cat", "elephant", "grape"]));
 
