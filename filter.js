@@ -74,5 +74,12 @@ const multipleconditions = (users, age) =>{
         return user.age >= age && user.active === true;
     });
 }
+
+const exactlytwice = (numbers) => {
+    return numbers.filter((num, index, arr)=>{
+        return arr.filter(item => item === num) .length === 2 && arr.indexOf(num) === index;
+        
+    });
+}
 console.log();
 
