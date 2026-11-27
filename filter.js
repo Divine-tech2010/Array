@@ -25,12 +25,19 @@ const evenNumbers = (arr) => {
 
 // Return only the numbers greater than 50.
 
-const greaterthan50 = (arr, target) => {
+const greaterthan = (arr, target) => {
     return arr.filter((value) =>{
         return value > target;
     });
 }
 
+// Return only the strings that are not empty.
 
-console.log(greaterthan50([3,15,30,45,2,3], 10));
+const emptyString = (words) => {
+    return words.filter((words) => {
+        return words!== "";
+    });
+}
+
+console.log(emptyString(["", " ", "hello", "JavaScript", "filter"]));
 
