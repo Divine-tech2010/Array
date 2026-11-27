@@ -39,5 +39,11 @@ const emptyString = (words) => {
     });
 }
 
-console.log(emptyString(["", " ", "hello", "JavaScript", "filter"]));
+const studentPass = (students, target) => {
+    return students.filter((student) =>{
+        return student.score >= target;
+    });
+}
+
+console.log(studentPass([{name: "John", score: 45}, {name: "Mary", score: 78}, {name: "David", score: 50}, {name: "Sarah", score: 32}, {name: "Peter", score: 90}], 50));
 
