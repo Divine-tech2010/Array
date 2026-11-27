@@ -63,5 +63,11 @@ const productPrice = (products, target) => {
     });
 }
 
-console.log(fivelongCharacters(["Apple", "banana", "orange", "cat", "elephant", "grape"]));
+const numrange = (numbers, start, end) => {
+    return numbers.filter((num) => {
+        return num >= start && num <= end;
+    });
+}
+
+console.log();
 
