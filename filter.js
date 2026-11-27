@@ -23,6 +23,14 @@ const evenNumbers = (arr) => {
     });
 };
 
+// Return only the numbers greater than 50.
 
-console.log(evenNumbers([3,15,30,45,2,3]));
+const greaterthan50 = (arr, target) => {
+    return arr.filter((value) =>{
+        return value > target;
+    });
+}
+
+
+console.log(greaterthan50([3,15,30,45,2,3], 10));
 
