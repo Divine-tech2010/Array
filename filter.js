@@ -45,5 +45,11 @@ const studentPass = (students, target) => {
     });
 }
 
-console.log(studentPass([{name: "John", score: 45}, {name: "Mary", score: 78}, {name: "David", score: 50}, {name: "Sarah", score: 32}, {name: "Peter", score: 90}], 50));
+const removeDuplicate = (numbers) => {
+    return numbers.filter((num, index) => {
+        return numbers.indexOf(num) === index;
+    });
+}
+
+console.log(removeDuplicate([4,4,4,2,3,5,6,8,5]));
 
