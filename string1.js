@@ -70,3 +70,15 @@ function extraEnd(str) {
 function firstTwo(str) {
   return str.length < 2 ? str : str.slice(0,2);
 }
+
+// Given a string of even length, return the first half. So the string "WooHoo" yields "Woo".
+
+// Examples
+
+// firstHalf('WooHoo') → Woo
+// firstHalf('HelloThere') → Hello
+// firstHalf('abcdefg') → abc
+
+function firstHalf(str) {
+  return str.slice(0, str.length/2);
+}
