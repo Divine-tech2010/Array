@@ -179,3 +179,15 @@ function withoutEnd2(str) {
 function middleTwo(str) {
   return str.length % 2 === 0 ? str.slice(str.length/2 -1, str.length/2 +1) : str[Math.floor(str.length/2)];
 }
+
+// Given a string, return true if it ends in "ly".
+
+// Examples
+
+// endsLy('oddly') → true
+// endsLy('y') → false
+// endsLy('oddl') → false
+
+function endsLy(str) {
+  return str.endsWith('ly');
+}
