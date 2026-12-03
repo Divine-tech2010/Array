@@ -106,3 +106,15 @@ function withoutEnd(str) {
 function comboString(a, b) {
   return a.length < b.length ? `${a}${b}${a}` : `${b}${a}${b}`;
 }
+
+// Given 2 strings, return their concatenation, except omit the first char of each. The strings will be at least length 1.
+
+// Examples
+
+// nonStart('Hello', 'There') → ellohere
+// nonStart('java', 'code') → avaode
+// nonStart('shotl', 'java') → hotlava
+
+function nonStart(a, b) {
+  return a.slice(1) + b.slice(1);
+}
