@@ -219,3 +219,16 @@ function twoChar(str, index) {
   }
   return str.slice(index, index + 2);
 }
+
+// Given a string of odd length, return the string length 3 from its middle, so "Candy" yields "and". The string length will be at least 3.
+
+// Examples
+
+// middleThree('Candy') → and
+// middleThree('and') → and
+// middleThree('solving') → lvi
+
+function middleThree(str) {
+  const midIndex = Math.floor(str.length / 2);
+  return str.slice(midIndex - 1, midIndex + 2);
+}
