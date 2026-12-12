@@ -292,3 +292,24 @@ function conCat(a, b) {
   return a + b;
 }
 
+// Given a string of any length, return a new string where the last 2 chars, if present, are swapped, so "coding" yields "codign". 
+
+// Examples
+
+// lastTwo ('coding') → codign
+// lastTwo ('cat') → cta 
+// lastTwo ('ab') ba
+
+function lastTwo(str) {
+  if (str.length < 2) {
+    return str;
+  }
+
+  const front = str.slice(0, str.length -2);
+  const secondLast = str.charAt(str.lenght - 2);
+  const last = str.charAt(str.length - 1);
+
+  return front + last + secondLast;
+}
+
+
