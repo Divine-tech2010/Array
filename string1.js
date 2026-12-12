@@ -346,3 +346,20 @@ function frontAgain(str) {
   return str.slice(0,2) === str.slice(-2);
 }
 
+// Given two srings, append them together (known as "concatenation") and return the result. However, if the strings are different lengths, omit chars from the longer string so it is the same length as the shorter string. So "Hello" and "Hi" yield "loHi". The strings may be any length. 
+
+// Examples 
+
+// minCat('Hello', 'Hi') → loHi
+// minCat('Hello', 'Java') → ellojava
+// minCat('Java', 'Hello') → javaello
+
+function minCat(a,b) {
+  const minLen = Math.min(a.length, b.length);
+  const trimmedA = a.slice(a.length - minLen);
+  const trimmedB = b.slice(b.length - minLen);
+  return trimmedA + trimmedB;
+}
+
+
+console.log()
