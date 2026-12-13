@@ -451,6 +451,27 @@ function withoutX(str) {
   return str;
 }
 
-console.log(withoutX('xHix')); // → Hi
-console.log(withoutX('xHi')); // → Hi
-console.log(withoutX('Hxix')); // → Hxi
+
+// Given a string, if one or both of the first 2 chars is 'x', return the string without those 'x' chars, and otherwise return the string unchanged. This is a little harder than it looks.
+
+// Examples
+
+// withoutX2('xHi') → Hi
+// withoutX2('Hxi') → Hi
+// withoutX2('Hi') → Hi
+
+function withoutX2(str) {
+  let result = "";
+
+  if (str.length > 0 && str.charAt(0) !== 'x') {
+    result += str.charAt(0);
+  }
+
+  if (str.length > 1 && str.charAt(1) !== 'x') {
+    result += str.charAt(1);
+  }
+
+  return result + str.substring(2);
+}
+
+console.log()
