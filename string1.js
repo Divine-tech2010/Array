@@ -394,4 +394,24 @@ function without2(str) {
   return str;
 }
 
+// Given a string, return a version without the first 2 chars. Except keep the first char if it is 'a' and keep the second char if it is 'b'. The string may be any length.
+// Note: you can use str.slice(i, j), which will not throw an error if the indices are out of bounds.
+
+// Examples
+
+// deFront('Hello') → llo
+// deFront('java') → va
+// deFront('away') → aay
+
+function deFront(str) {
+  let result = '';
+  if (str.length >= 1 && str[0] === 'a') {
+    result += str[0];
+  }
+  if (str.length >= 2 && str[1] === 'b') {
+    result += str[1];
+  }
+  return result + str.slice(2);
+}
+
 console.log()
