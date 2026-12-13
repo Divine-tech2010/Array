@@ -611,4 +611,40 @@ function bobThere(str) {
   return false;
 }
 
+
+// We'll say that a string is xy-balanced if for all the 'x' chars in the string, there exists a 'y' char somewhere later in the string. So "xxy" is balanced, but "xyx" is not. One 'y' can balance multiple 'x's. Return true if the given string is xy-balanced.
+
+// Examples
+
+// xyBalance('aaxbby') → true
+// xyBalance('aaxbb') → false
+// xyBalance('yaaxbb') → false
+
+
+function xyBalance(str) {
+  let lastXIndex = -1;
+  let lastYIndex = -1;
+
+  for (let i = 0; i < str.length; i++) {
+    if (str[i] === 'x') {
+      lastXIndex = i;
+    } else if (str[i] === 'y') {
+      lastYIndex = i;
+    }
+  }
+
+  // If there are no 'x' characters, the string is balanced
+  if (lastXIndex === -1) {
+    return true;
+  }
+
+  // If there are no 'y' characters, the string is not balanced
+  if (lastYIndex === -1) {
+    return false;
+  }
+
+  // Check if all 'x' characters have a corresponding 'y' character later in the string
+  return lastXIndex < lastYIndex;
+}
+
 console.log()
