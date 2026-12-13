@@ -429,4 +429,28 @@ function startWord(str, word) {
   return "";
 }
 
-console.log()
+
+// Given a string, if the first or last chars are 'x', return the string without those 'x' chars, and otherwise return the string unchanged.
+
+// Examples
+
+// withoutX('xHix') → Hi
+// withoutX('xHi') → Hi
+// withoutX('Hxix') → Hxi
+
+function withoutX(str) {
+  if (str.length === 0) {
+    return str;
+  }
+  if (str[0] === 'x') {
+    str = str.slice(1);
+  }
+  if (str[str.length - 1] === 'x') {
+    str = str.slice(0, -1);
+  }
+  return str;
+}
+
+console.log(withoutX('xHix')); // → Hi
+console.log(withoutX('xHi')); // → Hi
+console.log(withoutX('Hxix')); // → Hxi
